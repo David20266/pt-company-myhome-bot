@@ -15251,13 +15251,16 @@
       "26874656",
       "26875153",
       "26876591",
-      "26876420"
+      "26876420",
+      "26877029",
+      "26845274",
+      "26562636"
     ]
   },
   "max_ids": {
-    "myhome_rent": 26876591
+    "myhome_rent": 26877029
   },
   "heartbeat_week": "2026-W49",
-  "last_successful_scan_at": "2026-12-02T10:58:08.884764+00:00",
+  "last_successful_scan_at": "2026-12-02T11:18:02.060686+00:00",
   "url_change_recovery_completed": true
 }
