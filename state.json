@@ -15298,13 +15298,14 @@
       "26916375",
       "26916981",
       "26918437",
-      "26919923"
+      "26919923",
+      "26870198"
     ]
   },
   "max_ids": {
     "myhome_rent": 26919923
   },
   "heartbeat_week": "2026-W49",
-  "last_successful_scan_at": "2026-12-05T13:13:01.059994+00:00",
+  "last_successful_scan_at": "2026-12-05T13:32:55.640513+00:00",
   "url_change_recovery_completed": true
 }
