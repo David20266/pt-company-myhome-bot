@@ -15305,13 +15305,16 @@
       "26857940",
       "26922380",
       "23944512",
-      "26919933"
+      "26919933",
+      "26922982",
+      "26921201",
+      "26922933"
     ]
   },
   "max_ids": {
-    "myhome_rent": 26922380
+    "myhome_rent": 26922982
   },
   "heartbeat_week": "2026-W49",
-  "last_successful_scan_at": "2026-12-06T07:58:06.176810+00:00",
+  "last_successful_scan_at": "2026-12-06T08:18:00.125118+00:00",
   "url_change_recovery_completed": true
 }
