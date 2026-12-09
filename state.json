@@ -15356,13 +15356,14 @@
       "26955341",
       "26955320",
       "26955743",
-      "26900635"
+      "26900635",
+      "26957243"
     ]
   },
   "max_ids": {
-    "myhome_rent": 26955743
+    "myhome_rent": 26957243
   },
   "heartbeat_week": "2026-W50",
-  "last_successful_scan_at": "2026-12-09T08:38:02.102293+00:00",
+  "last_successful_scan_at": "2026-12-09T08:52:58.088410+00:00",
   "url_change_recovery_completed": true
 }
