@@ -15408,13 +15408,14 @@
       "26997291",
       "26997190",
       "26974141",
-      "26997167"
+      "26997167",
+      "26997769"
     ]
   },
   "max_ids": {
-    "myhome_rent": 26997291
+    "myhome_rent": 26997769
   },
   "heartbeat_week": "2026-W50",
-  "last_successful_scan_at": "2026-12-12T10:18:02.088894+00:00",
+  "last_successful_scan_at": "2026-12-12T10:33:03.347617+00:00",
   "url_change_recovery_completed": true
 }
