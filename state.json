@@ -15480,13 +15480,15 @@
       "26925728",
       "27030426",
       "27031928",
-      "27019363"
+      "27019363",
+      "26927017",
+      "27033018"
     ]
   },
   "max_ids": {
-    "myhome_rent": 27031928
+    "myhome_rent": 27033018
   },
   "heartbeat_week": "2026-W51",
-  "last_successful_scan_at": "2026-12-16T01:23:04.767165+00:00",
+  "last_successful_scan_at": "2026-12-16T04:48:12.513475+00:00",
   "url_change_recovery_completed": true
 }
