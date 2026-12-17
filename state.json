@@ -15510,13 +15510,15 @@
       "27006920",
       "27050716",
       "27020049",
-      "26925481"
+      "26925481",
+      "27053409",
+      "27052923"
     ]
   },
   "max_ids": {
-    "myhome_rent": 27052308
+    "myhome_rent": 27053409
   },
   "heartbeat_week": "2026-W51",
-  "last_successful_scan_at": "2026-12-17T10:38:19.431341+00:00",
+  "last_successful_scan_at": "2026-12-17T11:13:06.726603+00:00",
   "url_change_recovery_completed": true
 }
