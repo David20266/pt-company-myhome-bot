@@ -15577,13 +15577,14 @@
       "27085408",
       "27085392",
       "27084976",
-      "27084454"
+      "27084454",
+      "27087454"
     ]
   },
   "max_ids": {
-    "myhome_rent": 27085408
+    "myhome_rent": 27087454
   },
   "heartbeat_week": "2026-W52",
-  "last_successful_scan_at": "2026-12-21T09:33:15.252425+00:00",
+  "last_successful_scan_at": "2026-12-21T12:03:20.934163+00:00",
   "url_change_recovery_completed": true
 }
