@@ -15660,13 +15660,17 @@
       "21662064",
       "27139028",
       "27138636",
-      "21193284"
+      "21193284",
+      "27149747",
+      "27147700",
+      "27149508",
+      "27149493"
     ]
   },
   "max_ids": {
-    "myhome_rent": 27149114
+    "myhome_rent": 27149747
   },
-  "heartbeat_week": "2026-W52",
-  "last_successful_scan_at": "2026-12-27T20:36:32.889044+00:00",
+  "heartbeat_week": "2026-W53",
+  "last_successful_scan_at": "2026-12-28T06:21:54.210029+00:00",
   "url_change_recovery_completed": true
 }
